@@ -5,11 +5,10 @@ namespace LMSWebAPI.Models
     public class LoginRequest
     {
         [Required]
-        public string UserEmail { get; set; }
-        [Required]
-        public string UserPassword { get; set; }
+        [EmailAddress]
+        public string UserEmail { get; set; } = string.Empty;
 
         [Required]
-        public UserRole Role { get; set; }
+        public string UserPassword { get; set; } = string.Empty;
     }
 }
